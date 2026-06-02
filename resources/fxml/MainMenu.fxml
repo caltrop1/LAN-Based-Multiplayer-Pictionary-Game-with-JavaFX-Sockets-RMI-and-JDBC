@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="main-bg" stylesheets="/css/styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainMenuController">
+    <children>
+        <VBox alignment="CENTER" spacing="48.0" maxWidth="720.0">
+            <children>
+                <Label styleClass="main-title" text="PictoMania" />
+                <VBox alignment="TOP_CENTER" spacing="20.0">
+                    <children>
+                        <Button fx:id="createRoomBtn" mnemonicParsing="false" text="Create Room" onAction="#handleCreateRoom">
+                            <styleClass>
+                                <String fx:value="fun-btn" />
+                                <String fx:value="btn-red" />
+                            </styleClass>
+                        </Button>
+                        <Button fx:id="joinRoomBtn" mnemonicParsing="false" text="Join Room" onAction="#handleJoinRoom">
+                            <styleClass>
+                                <String fx:value="fun-btn" />
+                                <String fx:value="btn-blue" />
+                            </styleClass>
+                        </Button>
+                        <Button fx:id="statisticsBtn" mnemonicParsing="false" text="Statistics" onAction="#handleStatistics">
+                            <styleClass>
+                                <String fx:value="fun-btn" />
+                                <String fx:value="btn-yellow" />
+                            </styleClass>
+                        </Button>
+                        <Button fx:id="exitBtn" mnemonicParsing="false" text="Exit" onAction="#handleExit">
+                            <styleClass>
+                                <String fx:value="fun-btn" />
+                                <String fx:value="btn-purple" />
+                            </styleClass>
+                        </Button>
+                    </children>
+                </VBox>
+            </children>
+            <padding>
+                <Insets bottom="48.0" left="32.0" right="32.0" top="48.0" />
+            </padding>
+        </VBox>
+    </children>
+</StackPane>

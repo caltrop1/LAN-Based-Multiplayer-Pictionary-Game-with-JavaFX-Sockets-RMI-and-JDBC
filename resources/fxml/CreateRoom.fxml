@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="main-bg" stylesheets="/css/styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CreateRoomController">
+    <children>
+        <VBox alignment="CENTER" spacing="18.0" maxWidth="720.0">
+            <children>
+                <Label styleClass="main-title" text="Create Room" />
+                <Label styleClass="section-title" text="Local LAN Host" />
+                <Label styleClass="section-note" text="Your computer becomes the server for up to 4 players on the same local network." wrapText="true" />
+                <VBox alignment="CENTER_LEFT" maxWidth="Infinity" spacing="14.0" styleClass="form-card">
+                    <children>
+                        <Label styleClass="form-label" text="Room Name" />
+                        <TextField fx:id="roomNameField" promptText="Enter a room name" styleClass="input-box" />
+                        <Label styleClass="form-label" text="Your Name" />
+                        <TextField fx:id="usernameField" promptText="Host" styleClass="input-box" />
+                        <Label styleClass="form-label" text="Server Port" />
+                        <TextField fx:id="portField" promptText="7777" styleClass="input-box" />
+                        <Button fx:id="startServerBtn" mnemonicParsing="false" text="Start Server" styleClass="fun-btn btn-red" onAction="#startServer" />
+                        <Button mnemonicParsing="false" text="Back" styleClass="secondary-btn" onAction="#backToMenu" />
+                        <Label fx:id="statusLabel" styleClass="status-label" text="Ready to host. Share your local IP and port with nearby players." wrapText="true" />
+                    </children>
+                    <padding>
+                        <Insets top="24.0" right="24.0" bottom="24.0" left="24.0" />
+                    </padding>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</StackPane>

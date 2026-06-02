@@ -1,0 +1,262 @@
+.main-bg {
+  -fx-background-color: #0d0d15;
+  -fx-font-family: "Arial", "Helvetica", sans-serif;
+}
+
+.button,
+.color-picker {
+  -fx-cursor: hand;
+}
+
+.main-title {
+  -fx-font-size: 72px;
+  -fx-font-weight: 900;
+  -fx-text-fill: #ffffff;
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.3), 8, 0, 0, 4);
+  -fx-text-alignment: center;
+}
+
+.fun-btn {
+  -fx-pref-width: 360px;
+  -fx-pref-height: 64px;
+  -fx-font-size: 22px;
+  -fx-font-weight: bold;
+  -fx-text-fill: #ffffff;
+  -fx-cursor: hand;
+  -fx-border-radius: 20;
+  -fx-background-radius: 20;
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.25), 10, 0, 0, 6);
+}
+
+.fun-btn:hover {
+  -fx-scale-x: 1.05;
+  -fx-scale-y: 1.05;
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 15, 0, 0, 8);
+}
+
+.btn-red {
+  -fx-background-color: #ff6b6b;
+}
+
+.btn-red:hover {
+  -fx-background-color: #ff5252;
+}
+
+.btn-blue {
+  -fx-background-color: #4ecdc4;
+}
+
+.btn-blue:hover {
+  -fx-background-color: #2db8af;
+}
+
+.btn-yellow {
+  -fx-background-color: #ffd93d;
+  -fx-text-fill: #333333;
+}
+
+.btn-yellow:hover {
+  -fx-background-color: #ffc700;
+}
+
+.btn-purple {
+  -fx-background-color: #a55eea;
+}
+
+.btn-purple:hover {
+  -fx-background-color: #9042d8;
+}
+.section-title {
+  -fx-font-size: 24px;
+  -fx-font-weight: 800;
+  -fx-text-fill: #ffffff;
+}
+
+.section-note {
+  -fx-font-size: 16px;
+  -fx-text-fill: #d8e1ff;
+  -fx-max-width: 720px;
+}
+
+.form-card {
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 24;
+  -fx-border-color: rgba(255, 255, 255, 0.12);
+  -fx-border-width: 1;
+  -fx-border-radius: 24;
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 20, 0, 0, 12);
+}
+
+.form-label {
+  -fx-font-size: 14px;
+  -fx-font-weight: 700;
+  -fx-text-fill: #cbd6ff;
+}
+
+.input-box {
+  -fx-pref-width: 560px;
+  -fx-pref-height: 48px;
+  -fx-background-color: rgba(255, 255, 255, 0.16);
+  -fx-background-radius: 16;
+  -fx-border-radius: 16;
+  -fx-border-color: rgba(255, 255, 255, 0.18);
+  -fx-border-width: 1;
+  -fx-text-fill: #ffffff;
+  -fx-prompt-text-fill: rgba(255, 255, 255, 0.55);
+  -fx-padding: 0 14 0 14;
+}
+
+.input-box:focused {
+  -fx-border-color: #5bd6ff;
+}
+
+.secondary-btn {
+  -fx-pref-width: 132px;
+  -fx-pref-height: 42px;
+  -fx-background-color: rgba(255, 255, 255, 0.12);
+  -fx-background-radius: 12;
+  -fx-font-size: 15px;
+  -fx-font-weight: 800;
+  -fx-text-fill: #ffffff;
+  -fx-border-color: rgba(255, 255, 255, 0.18);
+  -fx-border-radius: 12;
+}
+
+.secondary-btn:hover {
+  -fx-background-color: rgba(255, 255, 255, 0.2);
+}
+
+.status-label {
+  -fx-font-size: 14px;
+  -fx-text-fill: #cbd6ff;
+  -fx-background-color: rgba(255, 255, 255, 0.05);
+  -fx-background-radius: 16;
+  -fx-padding: 14 14 14 14;
+}
+
+.game-header {
+  -fx-min-height: 64px;
+}
+
+.game-title {
+  -fx-font-size: 36px;
+  -fx-font-weight: 900;
+  -fx-text-fill: #ffffff;
+}
+
+.canvas-card {
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 24;
+  -fx-border-color: rgba(255, 255, 255, 0.12);
+  -fx-border-width: 1;
+  -fx-border-radius: 24;
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.2), 20, 0, 0, 12);
+}
+
+.canvas-host {
+  -fx-background-color: #ffffff;
+  -fx-background-radius: 12;
+}
+
+.drawing-canvas {
+  -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.25), 10, 0, 0, 10);
+}
+
+.picker-row {
+  -fx-spacing: 12px;
+  -fx-alignment: center-left;
+}
+
+.scoreboard-card {
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 24;
+  -fx-padding: 18px;
+  -fx-spacing: 14px;
+}
+
+.score-entry {
+  -fx-font-size: 16px;
+  -fx-text-fill: #ffffff;
+}
+
+.timer-label {
+  -fx-font-size: 15px;
+  -fx-font-weight: 800;
+  -fx-text-fill: #ffffff;
+}
+
+.word-display-label {
+  -fx-font-size: 24px;
+  -fx-font-weight: 900;
+  -fx-text-fill: #ffffff;
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 12;
+  -fx-padding: 12 14 12 14;
+}
+
+.guess-box {
+  -fx-spacing: 12px;
+  -fx-alignment: center-left;
+}
+
+.guess-input {
+  -fx-pref-height: 44px;
+  -fx-background-color: rgba(255, 255, 255, 0.14);
+  -fx-background-radius: 16;
+  -fx-border-color: rgba(255, 255, 255, 0.14);
+  -fx-border-radius: 16;
+  -fx-text-fill: #ffffff;
+  -fx-prompt-text-fill: rgba(255, 255, 255, 0.55);
+  -fx-padding: 0 14 0 14;
+}
+
+.guess-button {
+  -fx-pref-width: 104px;
+  -fx-pref-height: 44px;
+  -fx-font-size: 16px;
+  -fx-font-weight: 800;
+  -fx-text-fill: #ffffff;
+  -fx-background-color: #4ecdc4;
+  -fx-background-radius: 14;
+}
+
+.guess-button:hover {
+  -fx-background-color: #2db8af;
+}
+
+.game-sidebar {
+  -fx-pref-width: 260px;
+  -fx-max-width: 280px;
+}
+
+.status-box {
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 16;
+  -fx-padding: 14px;
+  -fx-text-fill: #cbd6ff;
+  -fx-pref-width: 100%;
+}
+
+.leaderboard-table {
+  -fx-background-color: rgba(255, 255, 255, 0.08);
+  -fx-background-radius: 16;
+  -fx-border-color: rgba(255, 255, 255, 0.12);
+  -fx-border-radius: 16;
+  -fx-border-width: 1;
+}
+
+.leaderboard-table .column-header-background,
+.leaderboard-table .column-header,
+.leaderboard-table .filler {
+  -fx-background-color: rgba(255, 255, 255, 0.12);
+}
+
+.leaderboard-table .column-header .label {
+  -fx-text-fill: #ffffff;
+  -fx-font-weight: 800;
+}
+
+.leaderboard-table .table-row-cell {
+  -fx-background-color: rgba(255, 255, 255, 0.05);
+  -fx-text-background-color: #ffffff;
+}

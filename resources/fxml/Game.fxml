@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="main-bg" stylesheets="/css/styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.GameController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="18.0" styleClass="game-header">
+            <children>
+                <Label styleClass="game-title" text="PictoMania" />
+                <HBox alignment="CENTER_LEFT" spacing="12.0" HBox.hgrow="ALWAYS">
+                    <children>
+                        <Label fx:id="timerLabel" styleClass="timer-label" text="Time: 01:00" />
+                        <Label fx:id="serverInfoLabel" styleClass="timer-label" text="Room: 127.0.0.1:7777" />
+                        <Label fx:id="drawerLabel" styleClass="timer-label" text="Drawer: waiting" />
+                        <Label fx:id="roundStatusLabel" styleClass="timer-label" text="Waiting for game..." />
+                    </children>
+                </HBox>
+            </children>
+            <padding>
+                <Insets top="16.0" right="20.0" bottom="10.0" left="20.0" />
+            </padding>
+        </HBox>
+    </top>
+    <center>
+        <VBox spacing="12.0" styleClass="canvas-card" BorderPane.alignment="CENTER">
+            <children>
+                <Label fx:id="wordDisplayLabel" maxWidth="Infinity" styleClass="word-display-label" text="Waiting for word..." />
+                <HBox fx:id="wordOptionsBox" alignment="CENTER_LEFT" spacing="12.0" visible="false" managed="false">
+                    <children>
+                        <Button fx:id="wordOption1Btn" mnemonicParsing="false" styleClass="guess-button" />
+                        <Button fx:id="wordOption2Btn" mnemonicParsing="false" styleClass="guess-button" />
+                        <Button fx:id="wordOption3Btn" mnemonicParsing="false" styleClass="guess-button" />
+                    </children>
+                </HBox>
+                <StackPane fx:id="canvasHost" minHeight="320.0" minWidth="420.0" styleClass="canvas-host" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Canvas fx:id="drawCanvas" styleClass="drawing-canvas" />
+                    </children>
+                </StackPane>
+                <HBox alignment="CENTER_LEFT" styleClass="picker-row">
+                    <children>
+                        <ColorPicker fx:id="colorPicker" />
+                        <Button fx:id="eraserBtn" mnemonicParsing="false" text="Eraser" styleClass="secondary-btn" />
+                        <Button fx:id="clearBtn" mnemonicParsing="false" text="Clear" styleClass="secondary-btn" />
+                    </children>
+                </HBox>
+                <HBox alignment="CENTER_LEFT" styleClass="guess-box">
+                    <children>
+                        <TextField fx:id="guessField" promptText="Enter guess..." styleClass="guess-input" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="guessBtn" mnemonicParsing="false" text="Guess" styleClass="guess-button" />
+                    </children>
+                </HBox>
+                <Label fx:id="guessStatusLabel" maxWidth="Infinity" styleClass="status-label" text="Type your guess and click Guess." wrapText="true" />
+            </children>
+            <padding>
+                <Insets top="14.0" right="14.0" bottom="14.0" left="14.0" />
+            </padding>
+        </VBox>
+    </center>
+    <right>
+        <VBox spacing="14.0" styleClass="game-sidebar">
+            <children>
+                <Label styleClass="section-title" text="Players" />
+                <VBox spacing="10.0" styleClass="scoreboard-card" VBox.vgrow="ALWAYS">
+                    <children>
+                        <Label fx:id="player1Score" styleClass="score-entry" text="Host: 0 pts" />
+                        <Label fx:id="player2Score" styleClass="score-entry" text="Player 2: 0 pts" />
+                        <Label fx:id="player3Score" styleClass="score-entry" text="Player 3: 0 pts" />
+                        <Label fx:id="player4Score" styleClass="score-entry" text="Player 4: 0 pts" />
+                    </children>
+                </VBox>
+                <Button fx:id="backToMenuBtn" maxWidth="Infinity" mnemonicParsing="false" text="Back to Menu" styleClass="secondary-btn" onAction="#backToMenu" />
+            </children>
+            <padding>
+                <Insets top="0.0" right="20.0" bottom="20.0" left="14.0" />
+            </padding>
+        </VBox>
+    </right>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="0.0" top="0.0" />
+    </padding>
+</BorderPane>

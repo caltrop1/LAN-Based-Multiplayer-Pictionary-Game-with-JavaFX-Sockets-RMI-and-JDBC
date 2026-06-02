@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane styleClass="main-bg" stylesheets="/css/styles.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.LobbyController">
+    <children>
+        <VBox alignment="CENTER" spacing="18.0" maxWidth="720.0">
+            <children>
+                <Label styleClass="main-title" text="Lobby" />
+                <Label fx:id="roomStatusLabel" styleClass="section-note" text="Waiting for players..." wrapText="true" />
+                <VBox alignment="CENTER_LEFT" maxWidth="Infinity" spacing="14.0" styleClass="form-card">
+                    <children>
+                        <Label styleClass="section-title" text="Players" />
+                        <Label fx:id="player1Label" styleClass="score-entry" text="" />
+                        <Label fx:id="player2Label" styleClass="score-entry" text="" />
+                        <Label fx:id="player3Label" styleClass="score-entry" text="" />
+                        <Label fx:id="player4Label" styleClass="score-entry" text="" />
+                        <Button fx:id="startGameBtn" mnemonicParsing="false" text="Start Game" styleClass="fun-btn btn-yellow" onAction="#startGame" />
+                        <Button fx:id="backToMenuBtn" mnemonicParsing="false" text="Back to Menu" styleClass="secondary-btn" onAction="#backToMenu" />
+                    </children>
+                    <padding>
+                        <Insets top="24.0" right="24.0" bottom="24.0" left="24.0" />
+                    </padding>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+</StackPane>
